@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo do Sonic</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="tela-jogo">
+        <img src="imagens/imagem de fundo sonic.jpg" class="fundo" alt="Fundo">
+
+        <div class="placar">Pontos: <span id="pontos">0</span></div>
+
+        <img id="sonic" src="imagens/imagem 2.gif" alt="Sonic">
+
+        <div id="bola"></div>
+
+        <div id="gameover">
+            <h2>GAME OVER</h2>
+            <button onclick="reiniciar()">Jogar de Novo</button>
+        </div>
+    </div>
+
+    <p class="ajuda">Use as setas: ⬅️ Esquerda | ➡️ Direita | ⬆️ Pular</p>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
